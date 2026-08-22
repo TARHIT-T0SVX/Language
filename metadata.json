@@ -1,0 +1,7 @@
+{
+  "name": "Offline Speech-to-Text",
+  "description": "Offline speech-to-text and audio transcription app with live dictation, file import, multi-language packs, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">Offline Transcribe</string>
+    <string name="nav_dictate">Dictate</string>
+    <string name="nav_import">Import</string>
+    <string name="nav_history">History</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Dictation Screen -->
+    <string name="dictate_title">Live Speech to Text</string>
+    <string name="offline_badge">100% Offline</string>
+    <string name="press_to_record">Tap to Start Recording</string>
+    <string name="recording_in_progress">Listening...</string>
+    <string name="dictation_hint">Your transcribed speech will appear here in real time with high accuracy...</string>
+    <string name="word_count_label">%1$d words</string>
+    <string name="char_count_label">%1$d chars</string>
+    <string name="duration_label">%1$s</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_save">Save</string>
+    <string name="action_export">Export</string>
+    <string name="copied_to_clipboard">Text copied to clipboard</string>
+    <string name="transcript_saved">Transcription saved to history</string>
+
+    <!-- Audio Import Screen -->
+    <string name="import_title">Audio File Transcription</string>
+    <string name="import_subtitle">Select or upload any .mp3, .wav, .m4a, or .aac file to transcribe locally.</string>
+    <string name="choose_audio_file">Choose Audio File</string>
+    <string name="transcribe_now">Transcribe Audio Offline</string>
+    <string name="audio_details">Audio File Information</string>
+    <string name="file_name">File Name</string>
+    <string name="duration">Duration</string>
+    <string name="file_size">File Size</string>
+    <string name="transcribing_progress">Processing audio on-device...</string>
+
+    <!-- Models Screen -->
+    <string name="models_title">Offline Language Models</string>
+    <string name="models_subtitle">Download and manage local neural speech recognition packs for zero-data usage.</string>
+    <string name="downloaded_badge">Installed</string>
+    <string name="download_action">Download</string>
+    <string name="active_badge">Active</string>
+    <string name="storage_used">Offline Storage Used</string>
+
+    <!-- History Screen -->
+    <string name="history_title">Saved Transcripts</string>
+    <string name="search_hint">Search transcripts, notes, tags...</string>
+    <string name="no_transcripts_yet">No saved transcriptions yet</string>
+    <string name="no_transcripts_sub">Record live speech or import audio files to save notes locally.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">App Settings</string>
+    <string name="security_section">Security &amp; Privacy</string>
+    <string name="biometric_lock">Biometric / PIN Protection</string>
+    <string name="biometric_lock_desc">Require fingerprint, face, or PIN to open saved transcripts.</string>
+    <string name="audio_quality">Audio Recording Quality</string>
+    <string name="audio_quality_desc">High sample rate (16kHz PCM mono) for highest accuracy.</string>
+    <string name="auto_punctuation">Automatic Punctuation</string>
+    <string name="auto_punctuation_desc">Automatically capitalize sentences and add punctuation.</string>
+</resources>

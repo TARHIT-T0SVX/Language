@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">অফলাইন ট্রান্সক্রাইব</string>
+    <string name="nav_dictate">ডিকটেশন</string>
+    <string name="nav_import">ইম্পোর্ট</string>
+    <string name="nav_history">হিস্ট্রি</string>
+    <string name="nav_models">মডেল</string>
+    <string name="nav_settings">সেটিংস</string>
+
+    <string name="dictate_title">লাইভ স্পিচ টু টেক্সট</string>
+    <string name="offline_badge">১০০% অফলাইন</string>
+    <string name="press_to_record">রেকর্ড করতে ট্যাপ করুন</string>
+    <string name="recording_in_progress">শুনছি...</string>
+    <string name="dictation_hint">আপনার বক্তব্য এখানে সরাসরি বাংলায় লিখিত হবে...</string>
+    <string name="word_count_label">%1$d শব্দ</string>
+    <string name="char_count_label">%1$d অক্ষর</string>
+    <string name="duration_label">%1$s</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_clear">মুছুন</string>
+    <string name="action_save">সংরক্ষণ</string>
+    <string name="action_export">এক্সপোর্ট</string>
+    <string name="copied_to_clipboard">টেক্সট ক্লিপবোর্ডে কপি করা হয়েছে</string>
+    <string name="transcript_saved">ট্রান্সক্রিপশন সফলভাবে সংরক্ষিত হয়েছে</string>
+
+    <string name="import_title">অডিও ফাইল ট্রান্সক্রিপশন</string>
+    <string name="import_subtitle">যেকোনো .mp3, .wav, বা .m4a অডিও ফাইল নির্বাচন করে অফলাইনে ট্রান্সক্রাইব করুন।</string>
+    <string name="choose_audio_file">অডিও ফাইল বাছাই করুন</string>
+    <string name="transcribe_now">অফলাইনে রূপান্তর করুন</string>
+    <string name="audio_details">অডিও ফাইল বিবরণ</string>
+    <string name="file_name">ফাইলের নাম</string>
+    <string name="duration">সময়কাল</string>
+    <string name="file_size">ফাইলের আকার</string>
+    <string name="transcribing_progress">ডিভাইসে অডিও বিশ্লেষণ চলছে...</string>
+
+    <string name="models_title">অফলাইন ভাষা মডেল</string>
+    <string name="models_subtitle">ইন্টারনেট ছাড়াই ব্যবহারের জন্য স্থানীয় নিউরাল ভাষা প্যাক ডাউনলোড ও পরিচালনা করুন।</string>
+    <string name="downloaded_badge">সংরক্ষিত</string>
+    <string name="download_action">ডাউনলোড</string>
+    <string name="active_badge">সক্রিয়</string>
+    <string name="storage_used">ব্যবহৃত অফলাইন স্টোরেজ</string>
+
+    <string name="history_title">সংরক্ষিত ট্রান্সক্রিপ্ট</string>
+    <string name="search_hint">ট্রান্সক্রিপ্ট বা নোট খুঁজুন...</string>
+    <string name="no_transcripts_yet">এখনও কোনো ট্রান্সক্রিপ্ট সংরক্ষিত নেই</string>
+    <string name="no_transcripts_sub">লাইভ কথা বলুন বা অডিও ফাইল ইম্পোর্ট করে অফলাইনে সংরক্ষণ করুন।</string>
+
+    <string name="settings_title">অ্যাপ সেটিংস</string>
+    <string name="security_section">নিরাপত্তা ও গোপনীয়তা</string>
+    <string name="biometric_lock">বায়োমেট্রিক / পিন সুরক্ষা</string>
+    <string name="biometric_lock_desc">সংরক্ষিত নোট দেখতে ফিঙ্গারপ্রিন্ট বা পিন প্রয়োজন করুন।</string>
+    <string name="audio_quality">অডিও রেকর্ডিং মান</string>
+    <string name="audio_quality_desc">উচ্চ মানের 16kHz PCM সাউন্ড ক্যাপচার।</string>
+    <string name="auto_punctuation">স্বয়ংক্রিয় যতিচিহ্ন</string>
+    <string name="auto_punctuation_desc">স্বয়ংক্রিয়ভাবে বাক্যের শেষে দাঁড়ি বা কমা যুক্ত করুন।</string>
+</resources>

@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">ऑफ़लाइन ट्रांसक्राइब</string>
+    <string name="nav_dictate">डिक्टेट</string>
+    <string name="nav_import">इंपोर्ट</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_models">मॉडल</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <string name="dictate_title">लाइव स्पीच-टू-टेक्स्ट</string>
+    <string name="offline_badge">100% ऑफ़लाइन</string>
+    <string name="press_to_record">रिकॉर्डिंग शुरू करने के लिए टैप करें</string>
+    <string name="recording_in_progress">सुन रहा है...</string>
+    <string name="dictation_hint">आपका बोला गया पाठ यहाँ वास्तविक समय में दिखाई देगा...</string>
+    <string name="word_count_label">%1$d शब्द</string>
+    <string name="char_count_label">%1$d वर्ण</string>
+    <string name="duration_label">%1$s</string>
+    <string name="action_copy">कॉपी</string>
+    <string name="action_clear">साफ़ करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_export">निर्यात</string>
+    <string name="copied_to_clipboard">टेक्स्ट क्लिपबोर्ड पर कॉपी किया गया</string>
+    <string name="transcript_saved">प्रतिलेख इतिहास में सहेजा गया</string>
+
+    <string name="import_title">ऑडियो फ़ाइल ट्रांसक्रिप्शन</string>
+    <string name="import_subtitle">ऑफ़लाइन ट्रांसक्राइब करने के लिए .mp3, .wav या .m4a ऑडियो फ़ाइल चुनें।</string>
+    <string name="choose_audio_file">ऑडियो फ़ाइल चुनें</string>
+    <string name="transcribe_now">ऑफ़लाइन ट्रांसक्राइब करें</string>
+    <string name="audio_details">ऑडियो फ़ाइल जानकारी</string>
+    <string name="file_name">फ़ाइल का नाम</string>
+    <string name="duration">अवधि</string>
+    <string name="file_size">फ़ाइल का आकार</string>
+    <string name="transcribing_progress">डिवाइस पर ऑडियो विश्लेषण जारी है...</string>
+
+    <string name="models_title">ऑफ़लाइन भाषा मॉडल</string>
+    <string name="models_subtitle">बिना इंटरनेट के उपयोग के लिए स्थानीय तंत्रिका भाषा पैक डाउनलोड और प्रबंधित करें।</string>
+    <string name="downloaded_badge">स्थापित</string>
+    <string name="download_action">डाउनलोड</string>
+    <string name="active_badge">सक्रिय</string>
+    <string name="storage_used">उपयोग किया गया ऑफ़लाइन संग्रहण</string>
+
+    <string name="history_title">सहेजे गए प्रतिलेख</string>
+    <string name="search_hint">प्रतिलेख या नोट्स खोजें...</string>
+    <string name="no_transcripts_yet">अभी तक कोई सहेजा गया प्रतिलेख नहीं है</string>
+    <string name="no_transcripts_sub">लाइव बोलें या ऑफ़लाइन सहेजने के लिए ऑडियो फ़ाइलें आयात करें।</string>
+
+    <string name="settings_title">ऐप सेटिंग्स</string>
+    <string name="security_section">सुरक्षा और गोपनीयता</string>
+    <string name="biometric_lock">बायोमेट्रिक / पिन सुरक्षा</string>
+    <string name="biometric_lock_desc">सहेजे गए नोट्स देखने के लिए फ़िंगरप्रिंट या पिन की आवश्यकता करें।</string>
+    <string name="audio_quality">ऑडियो रिकॉर्डिंग गुणवत्ता</string>
+    <string name="audio_quality_desc">उच्च सटीकता के लिए 16kHz PCM ऑडियो रिकॉर्डिंग।</string>
+    <string name="auto_punctuation">स्वचालित विराम चिह्न</string>
+    <string name="auto_punctuation_desc">वाक्यों में स्वचालित रूप से विराम चिह्न जोड़ें।</string>
+</resources>
